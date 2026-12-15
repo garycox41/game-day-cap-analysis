@@ -1,1 +1,1 @@
-Moved to https://gamedaycap.github.io
+Moved to https://gamedaycapclash.com
